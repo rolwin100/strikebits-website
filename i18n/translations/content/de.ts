@@ -438,11 +438,13 @@ export const de: ContentOverrides = {
         ],
       },
       {
-        tagline: "Live-Versandkosten von Paketdiensten im Checkout, für Händler, die weltweit versenden.",
+        tagline:
+          "Versandkosten nach Warenkorbwert, Gewicht, Produkt oder Postleitzahl, dazu Live-Tarife der Paketdienste. Ein Simulator zeigt, warum jeder Tarif erscheint.",
         features: [
-          "Echtzeit-Tarife mehrerer Versanddienstleister",
-          "Funktioniert für Stores in jedem Land",
-          "Verfügbar auf Englisch, Französisch und Deutsch",
+          "Tarifregeln nach Warenkorbwert, Gewicht, Produkt-Tag, Produkttyp, Kollektion und Postleitzahl",
+          "Live-Tarife von UPS, FedEx und DHL neben Ihren eigenen Regeln",
+          "Ein Warenkorb-Simulator, der jeden Warenkorb testet und jeden Tarif erklärt",
+          "Schwellen für kostenlosen Versand, Bearbeitungsgebühren, Rundung sowie Mindest- und Höchstbeträge",
         ],
       },
     ],

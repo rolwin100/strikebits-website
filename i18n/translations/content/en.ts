@@ -563,15 +563,17 @@ const apps: PortfolioApp[] = [
   {
     slug: "sugar-ship",
     name: "Sugar Ship",
-    // TODO: confirm the final name and pitch before launch
-    tagline: "Live carrier shipping rates at checkout, for merchants shipping anywhere in the world.",
+    // Taken from the Sugar Ship App Store listing (launched Dec 10, 2026)
+    tagline: "Shipping rates by cart total, weight, product or postcode, plus live carrier rates. A simulator shows why each rate appears.",
     features: [
-      "Real-time rates from multiple carriers",
-      "Works for stores in any country",
-      "Available in English, French and German",
+      "Rate rules by cart total, weight, product tag, type, collection and postcode",
+      "Live UPS, FedEx and DHL rates alongside your own rules",
+      "A cart simulator that tests any cart and explains every rate",
+      "Free-shipping thresholds, handling fees, rounding and min/max charges",
     ],
-    status: "coming-soon",
+    status: "live",
     logo: "/apps/sugar-ship.png",
+    appStoreUrl: "https://apps.shopify.com/sugar-ship",
   },
 ];
 

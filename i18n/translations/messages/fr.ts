@@ -24,7 +24,7 @@ export const fr: DeepPartial<Messages> = {
     portfolio: {
       title: "Portfolio | StrikeBits",
       description:
-        "Applications Shopify conçues et exploitées par StrikeBits, dont Sugar Rush pour les ventes incitatives et complémentaires et Sugar Ship pour les tarifs de livraison en direct.",
+        "Applications Shopify conçues et exploitées par StrikeBits, dont Sugar Rush pour les ventes incitatives et complémentaires et Sugar Ship pour les tarifs de livraison.",
     },
     privacy: {
       title: "Politique de confidentialité | StrikeBits",

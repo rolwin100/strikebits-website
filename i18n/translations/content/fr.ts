@@ -446,11 +446,12 @@ export const fr: ContentOverrides = {
       },
       {
         tagline:
-          "Tarifs de livraison des transporteurs en direct au checkout, pour les marchands qui expédient partout dans le monde.",
+          "Tarifs de livraison selon le montant du panier, le poids, le produit ou le code postal, plus les tarifs des transporteurs en direct. Un simulateur explique chaque tarif affiché.",
         features: [
-          "Tarifs en temps réel de plusieurs transporteurs",
-          "Fonctionne pour les boutiques de tous les pays",
-          "Disponible en anglais, français et allemand",
+          "Règles de tarifs par montant du panier, poids, tag produit, type, collection et code postal",
+          "Tarifs UPS, FedEx et DHL en direct, à côté de vos propres règles",
+          "Un simulateur qui teste n'importe quel panier et explique chaque tarif",
+          "Seuils de livraison gratuite, frais de manutention, arrondis et montants minimum et maximum",
         ],
       },
     ],
